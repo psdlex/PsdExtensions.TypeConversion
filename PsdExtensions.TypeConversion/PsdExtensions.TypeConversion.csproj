@@ -5,7 +5,24 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 		<LangVersion>latest</LangVersion>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<Title>PsdExtensions.TypeConversion</Title>
+		<Authors>psdlex</Authors>
+		<Description>A netstandard 2.0 library that converts a string into all numeric types using extension methods (before IParsable&lt;T&gt; and INumber&lt;T&gt;) , starting from byte and ending with BigInteger without using any reflection.</Description>
+		<PackageProjectUrl>https://github.com/psdlex/PsdExtensions.TypeConversion</PackageProjectUrl>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<RepositoryUrl>https://github.com/psdlex/PsdExtensions.TypeConversion</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
 	</PropertyGroup>
+
+	<ItemGroup>
+	  <None Include="..\README.md">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	</ItemGroup>
 
 	<ItemGroup>
 		<ProjectReference Include="..\PsdExtensions.TypeConversion.SourceGenerator\PsdExtensions.TypeConversion.SourceGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
