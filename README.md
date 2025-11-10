@@ -40,3 +40,6 @@ int myIntValue = (int)myBoxedIntValue;
 ## Additional Features
 - overload to provide `IFormatProvider`
 - overload to provide `NumberStyles`
+
+## Nuget
+https://www.nuget.org/packages/PsdExtensions.TypeConversion/1.0.0
